@@ -6,7 +6,7 @@
 
 body {
   background: #fff;
-  font-family: "Quattrocento Sans", "Helvetica Neue", Helvetica,
+  font-family: "Quattrocento Sans", "Pretendard", "Helvetica Neue", Helvetica,
     "Apple SD Gothic Neo", "Malgun Gothic", Arial, Dotum, sans-serif;
   margin: 100px 20px 0 250px;
   font-size: 20px;
@@ -47,7 +47,7 @@ div.badge {
 }
 
 .ko {
-  font-family: "Apple SD Gothic Neo", "Nanum Gothic", NanumGothic,
+  font-family: "Pretendard", "Apple SD Gothic Neo", "Nanum Gothic", NanumGothic,
     "Malgun Gothic", Dotum;
   font-weight: normal !important;
   font-size: 0.8em;
@@ -159,7 +159,7 @@ a.twitter-follow-button {
     h3 {
       display: inline-block;
       font-weight: normal;
-      font-family: "Apple SD Gothic Neo", "Malgun Gothic", dotum, sans-serif;
+      font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", dotum, sans-serif;
       margin: 0;
     }
     p {
@@ -192,7 +192,7 @@ a.twitter-follow-button {
   line-height: 2em;
   font-size: 17px;
   max-width: 700px;
-  font-family: "Apple SD Gothic Neo", "Malgun Gothic", Dotum, sans-serif;
+  font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", Dotum, sans-serif;
   a {
     word-break: keep-all;
   }
